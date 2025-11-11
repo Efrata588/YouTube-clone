@@ -1,0 +1,103 @@
+
+body{
+    margin: 0;
+    padding-top: 55px;
+    padding-left:80px;
+}
+p{
+    font-family: Roboto,arial;
+    margin-top: 0;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40PX;
+    background-color:rgba(243, 239, 240,0.5);
+    padding: 25px;
+    margin: 0;
+    margin-top: 1px;
+    margin-left: -8px;
+}
+@media (max-width:750px){
+    .container{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (min-width:751px) and (max-width:999px){
+       .container{
+        grid-template-columns: 1fr 1fr 1fr;
+    } 
+}
+@media (min-width:1000px){
+        .container{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+.thumbline{
+     position:relative;
+}
+.time-length{
+    font-family: roboto;
+    font-weight: bold;
+    padding:4px;
+    border-radius: 2px;
+    font-size: 12px;
+    position: absolute;
+    background-color: rgba(0,0,0,0.9);
+    color:white;
+    right:4px;
+    bottom:19px;
+}
+
+.t1{
+    width: 100%;
+    margin-bottom: 8px;
+   
+}
+.bottom{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    column-gap: -2px;
+}
+.s-image{
+ 
+}
+.logo{
+    width:36px;
+    border-radius:30px ;
+    
+}
+
+.video-title{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+.youtuber{
+    font-size: 12px;
+    color:rgb(96, 96, 96);
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.status{
+    font-size: 12px;
+    color:rgb(96, 96, 96);
+    margin-top: 4px;
+    margin-bottom: 0px;
+}
+.left-column{
+    background-color: white;
+    position: fixed;
+    bottom: 0;
+    left:0;
+    top:56px;
+    width:72px;
+    
+}

@@ -1,0 +1,48 @@
+
+@media (max-width:1200px){
+    .side-bar{
+    position: fixed;
+    top:55px;
+    bottom:0;
+    left: 0;
+    width:72px;
+    padding-top: 5px;
+    z-index: 200;
+    background-color: white;
+}
+}
+@media(min-width:1201px){
+    .side-bar{
+    position: fixed;
+    top:55px;
+    bottom:0;
+    left: 0;
+    width:80px;
+    padding-top: 5px;
+    z-index: 200;
+    background-color: white;
+    
+
+}
+}
+.side-bar-link{
+    height:74px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.side-bar-icons{
+    height:24px;
+    margin-bottom: 6px;
+}
+.icon-description{
+    font-family: roboto;
+    font-size: 10px;
+}
+.side-bar-link:hover{
+    background-color: rgb(229, 228, 228);
+    cursor: pointer;
+}
